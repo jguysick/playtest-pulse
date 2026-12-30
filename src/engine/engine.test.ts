@@ -272,7 +272,7 @@ describe('ranking', () => {
     expect(top.score).toBeCloseTo(15.84, 5);
     expect(top.rank).toBe(1);
     expect(shortlist.problems[1]).toMatchObject({
-      summary: 'Sound cuts out or plays at the wrong time',
+      summary: 'Sound cuts out or plays at the wrong time.',
       testerCount: 1,
       averageSeverity: 2,
       blockerCount: 0,
@@ -352,13 +352,13 @@ Severity: 3`;
   });
 
   it('caps the shortlist at shortlistLimit but counts every problem found', () => {
-    const text = `Phat happened: The game crashed at the title.
+    const text = `What happened: The game crashed at the title.
 Severity: 2
 
-That happened: My character is stuck behind a crate.
+What happened: My character is stuck behind a crate.
 Severity: 2
 
-That happened: My progress was not saved.
+What happened: My progress was not saved.
 Severity: 3
 
 What happened: The jump button does nothing.
@@ -420,6 +420,6 @@ Severity: 5`;
     expect(copied).toContain(
       '- "It crashed as soon as I opened the map from the pause screen." - Dev (Severity 4)',
     );
-    expect(copied).toContain('two');
+    expect(copied).toContain('2. Sound cuts out or plays at the wrong time.');
   });
 });
