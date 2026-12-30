@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "shortlistLimit": 5,
+  "similarityThreshold": 0.42,
+  "blockerSeverity": 4,
+  "weights": {
+    "testers": 2.2,
+    "averageSeverity": 1.4,
+    "blockers": 0.9
+  },
+  "severities": [
+    {
+      "value": 1,
+      "label": "Not a big deal",
+      "shortLabel": "Minor",
+      "matches": ["minor", "low", "cosmetic", "not a big deal", "tiny issue"]
+    },
+    {
+      "value": 2,
+      "label": "Annoying, but I can play on",
+      "shortLabel": "Annoying",
+      "matches": ["annoying", "small", "mild", "low medium"]
+    },
+    {
+      "value": 3,
+      "label": "It hurts the fun",
+      "shortLabel": "Hurts the fun",
+      "matches": ["medium", "normal", "moderate", "hurts the fun"]
+    },
+    {
+      "value": 4,
+      "label": "It blocks my progress",
+      "shortLabel": "Blocks progress",
+      "matches": ["high", "major", "blocks my progress", "blocks progress"]
+    },
+    {
+      "value": 5,
+      "label": "I can't play",
+      "shortLabel": "Can't play",
+      "matches": ["critical", "severe", "blocker", "cant play", "unplayable", "urgent", "showstopper"]
+    }
+  ],
+  "stopWords": [
+    "a", "about", "after", "again", "all", "also", "am", "an", "and", "any", "are", "as", "at",
+    "back", "be", "because", "been", "before", "being", "but", "by", "can", "could", "did", "do",
+    "does", "down", "each", "every", "for", "from", "game", "games", "get", "gets", "getting",
+    "go", "goes", "going", "got", "had", "has", "have", "he", "her", "here", "him", "his", "how",
+    "i", "if", "in", "into", "is", "it", "its", "just", "me", "more", "most", "much", "my", "no",
+    "not", "of", "off", "on", "one", "only", "or", "other", "our", "out", "over", "play", "played",
+    "player", "players", "playing", "really", "she", "should", "so", "some", "something", "than",
+    "that", "the", "their", "them", "then", "there", "these", "they", "thing", "things", "this",
+    "those", "three", "through", "time", "times", "to", "too", "two", "under", "up", "us", "very",
+    "was", "we", "went", "were", "what", "when", "where", "which", "while", "who", "why", "will",
+    "with", "would", "yes", "you", "your"
+  ],
+  "concepts": [
+    {
+      "id": "crash",
+      "summary": "The game closes or crashes.",
+      "groupReason": "a crash or forced close",
+      "terms": [
+        "crash*", "closed to desktop", "closed to my desktop", "back to desktop", "back to my desktop",
+        "kicked to desktop", "quit to desktop", "quit unexpectedly", "shut down", "shuts down",
+        "shutting down", "force close*", "exits to desktop", "game exits", "app exits", "app quit*",
+        "game quit*", "crashes to desktop", "hard crash*", "fatal error"
+      ]
+    },
+    {
+      "id": "stuck",
+      "summary": "A character gets stuck or stops moving.",
+      "groupReason": "a character that gets stuck",
+      "terms": [
+        "stuck", "stuck in place", "freezes in place", "frozen in place", "character freezes",
+        "character frozen", "cannot move", "cant move", "movement stops", "movement stopped",
+        "movement freezes", "cannot walk", "cant walk", "trapped", "wedged", "stuck behind",
+        "stuck between", "stuck against"
+      ]
+    },
+    {
+      "id": "save",
+      "summary": "Progress or purchases are lost after a reload.",
+      "groupReason": "lost progress or a save that does not stick",
+      "terms": [
+        "progress lost", "lost my progress", "lost progress", "save lost", "lost my save",
+        "save was lost", "save did not save", "save didnt save", "save doesnt save", "not saved",
+        "was not saved", "didnt save", "did not save", "old save", "lost save data",
+        "save data", "reload*", "loaded my save", "loading my save", "save file",
+        "saves keep disappearing", "progress reset", "reset my progress", "rolled back", "rollback",
+        "coins were back", "key was gone", "item was gone", "reward was gone"
+      ]
+    },
+    {
+      "id": "controls",
+      "summary": "Controls stop responding or do the wrong thing.",
+      "groupReason": "controls that stop responding",
+      "terms": [
+        "controls stop*", "controls dont work", "controls do nothing", "controls are unresponsive",
+        "button does nothing", "buttons do nothing", "button stopped working", "input stops",
+        "inputs stop", "unresponsive", "ignores my input", "ignored my input", "wrong button",
+        "double input", "double jump", "inputs drop*", "drops my input"
+      ]
+    },
+    {
+      "id": "launch",
+      "summary": "The game will not start.",
+      "groupReason": "a game that will not start",
+      "terms": [
+        "wont launch", "will not launch", "wont start", "will not start", "fails to launch",
+        "failed to launch", "fails to start", "failed to start", "stuck on the title screen",
+        "stuck on loading screen", "never loads", "does not load", "doesnt load", "wont load",
+        "black screen on launch", "black screen after the logo"
+      ]
+    },
+    {
+      "id": "audio",
+      "summary": "Sound cuts out or plays at the wrong time.",
+      "groupReason": "sound that cuts out or plays at the wrong time",
+      "terms": [
+        "no sound", "no audio", "sound cuts out", "sound cut out", "audio cuts out",
+        "audio cut out", "sound drops", "audio drops", "music stops", "music cuts out",
+        "voice lines overlap", "voice line overlap", "overlapping audio", "sound is delayed",
+        "audio is delayed", "sound glitch*", "audio glitch*", "crackling", "static"
+      ]
+    },
+    {
+      "id": "performance",
+      "summary": "The game stutters or runs slowly.",
+      "groupReason": "stutter or slow performance",
+      "terms": [
+        "lag*", "stutter*", "frame rate", "fps", "choppy", "slow*", "hitches", "hitching",
+        "lag spike*", "input delay", "takes forever to load", "long load times",
+        "freezes for a second", "freezes for a few seconds"
+      ]
+    },
+    {
+      "id": "text_small",
+      "summary": "Text is too small or hard to read.",
+      "groupReason": "text that is hard to read",
+      "terms": [
+        "tiny", "too small", "hard to read", "cant read", "cannot read", "unreadable", "squint*",
+        "text is small", "text too small", "font is too small", "font too small", "illegible"
+      ]
+    },
+    {
+      "id": "ui_obscure",
+      "summary": "The interface covers something important.",
+      "groupReason": "interface elements in the way",
+      "terms": [
+        "covers the", "covering the", "blocks the view", "cant see", "cannot see", "obscures",
+        "obscured", "off the screen", "off screen", "cut off", "overlaps", "overlapping",
+        "hud is in the way", "tooltip stays", "menu wont close", "menu will not close"
+      ]
+    },
+    {
+      "id": "puzzle_logic",
+      "summary": "A puzzle or objective does not work as intended.",
+      "groupReason": "a puzzle or objective that will not work",
+      "terms": [
+        "puzzle doesnt", "puzzle doesnt work", "puzzle wont", "door wont open", "door will not open",
+        "gate wont open", "gate will not open", "chest wont open", "switch does nothing",
+        "lever does nothing", "wrong answer", "objective wont", "objective will not",
+        "quest wont", "quest will not", "soft lock*", "softlock*", "cannot solve", "cant solve"
+      ]
+    },
+    {
+      "id": "visual",
+      "summary": "Graphics glitch, flicker, or show the wrong thing.",
+      "groupReason": "a visual glitch",
+      "terms": [
+        "flicker*", "texture*", "graphics glitch*", "visual glitch*", "clipping", "clips through",
+        "pop in", "pop-in", "screen tearing", "tearing", "invisible wall", "missing texture*",
+        "wrong colour", "wrong color", "stretched", "upside down", "model disappears",
+        "character disappears"
+      ]
+    },
+    {
+      "id": "rewards",
+      "summary": "Prices, items, or rewards are wrong.",
+      "groupReason": "a wrong price, item, or reward",
+      "terms": [
+        "wrong price", "costs too much", "charged twice", "double charge", "lost my coins",
+        "coins disappeared", "reward was not", "reward wasnt", "didnt get the item",
+        "did not get the item", "didnt receive", "did not receive", "item disappeared",
+        "duplicate item", "price is wrong", "infinite money", "money glitch"
+      ]
+    }
+  ]
+}
